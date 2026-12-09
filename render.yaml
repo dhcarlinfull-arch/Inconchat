@@ -1,0 +1,34 @@
+# ============================================================
+#  INCONCHAT no Render (plano FREE)
+#  Render le este arquivo automaticamente quando o repositorio
+#  e importado como "Blueprint".
+#
+#  O que ele faz:
+#   - compila o Dockerfile
+#   - sobe o site + API + WebSocket no MESMO endereco
+#   - confere a saude em /api/health
+#   - da um dominio gratis: https://<nome>.onrender.com
+# ============================================================
+
+services:
+  - type: web
+    name: inconchat
+    runtime: docker
+    plan: free
+    region: oregon
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      # O site e a API ficam no MESMO dominio, entao nao precisa de CORS.
+      # So preencha CORS_ORIGIN (com o dominio exato, NUNCA "*") se um dia
+      # separar o front (ex.: Cloudflare Pages):
+      #   value: https://inconchat.pages.dev
+      #
+      # Opcional: preencha depois no painel do Render com a URL real,
+      # ex.: https://inconchat.onrender.com
+      # - key: APP_URL
+      #   sync: false

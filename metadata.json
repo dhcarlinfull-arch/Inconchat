@@ -1,0 +1,6 @@
+{
+  "name": "INCONCHAT",
+  "description": "Plataforma independente de mensagens instantâneas em tempo real, stories, grupos, chamadas WebRTC e identidade INCONID.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

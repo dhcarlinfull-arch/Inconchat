@@ -1,0 +1,15 @@
+{
+  email admin@inconchat.duckdns.org
+}
+
+# Backend + frontend (mesmo servidor). Renomeie para o seu subdomínio DuckDNS.
+api.inconchat.duckdns.org {
+	encode zstd gzip
+	reverse_proxy inconchat:3000 {
+		header_up X-Forwarded-Proto {scheme}
+	}
+	log {
+		output stdout
+		format console
+	}
+}

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — INCONCHAT</title>
+  <meta name="description" content="Política de privacidade do INCONCHAT: quais dados são coletados, como são usados, armazenamento, exclusão de conta e contato." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://inconchat.pages.dev/privacy.html" />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #000000;
+      --surface: #0a0a0c;
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #f5f5f7;
+      --muted: #a1a1aa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 32px 20px 64px;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px 28px;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+    .header img {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.5rem;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      margin: 4px 0 0;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    h2 {
+      margin-top: 28px;
+      margin-bottom: 10px;
+      font-size: 1.1rem;
+      color: #ffffff;
+    }
+    p, li {
+      color: #d4d4d8;
+      font-size: 0.95rem;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    code {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.85em;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="header">
+      <img src="/assets/aistudio/_cone_Premium_de_Chat_IC_f9170624.png" alt="INCONCHAT" />
+      <div>
+        <h1>Política de Privacidade — INCONCHAT</h1>
+        <p class="meta">Pacote: <code>com.inconchat.app</code> · Proprietário: Rinzler · Última atualização: Novembro de 2026</p>
+      </div>
+    </div>
+
+    <p>
+      O <strong>INCONCHAT</strong> foi projetado com foco em privacidade, identidade por <strong>InconID</strong> e
+      comunicação segura em tempo real. Esta política descreve quais dados são processados, como são protegidos
+      e quais controles estão disponíveis para cada usuário nas versões Web, PWA, Android e iOS.
+    </p>
+
+    <h2>1. Dados Coletados e Armazenados</h2>
+    <ul>
+      <li><strong>Dados de Conta e Perfil:</strong> nome de exibição, identificador único (InconID), foto de perfil, recado de status e chave pública para criptografia ponta a ponta (E2EE).</li>
+      <li><strong>Autenticação:</strong> credenciais internas protegidas por hash criptográfico ou autenticação federada via Google Sign-In (quando configurada).</li>
+      <li><strong>Mensagens, Mídias e Stories:</strong> mensagens de texto, enquetes, áudios, imagens, vídeos, documentos e stories enviados pelo usuário são armazenados no servidor em banco SQLite com integridade transacional até expiração automática (stories em 24h ou mensagens temporárias configuradas) ou exclusão pelo usuário.</li>
+      <li><strong>Chaves E2EE:</strong> em conversas criptografadas, o conteúdo é cifrado no dispositivo do remetente utilizando as chaves públicas dos participantes; o servidor armazena apenas a carga cifrada.</li>
+      <li><strong>Comunidades e Grupos:</strong> participação, cargos (Proprietário, Administrador ou Membro), anúncios, comentários e reações.</li>
+    </ul>
+
+    <h2>2. Chamadas de Áudio, Vídeo e Transmissão de Tela</h2>
+    <p>
+      As chamadas de voz, chamadas de vídeo e transmissões de tela utilizam sinalização via WebSocket e transporte
+      <strong>WebRTC</strong> ponto a ponto quando disponível. Streams de áudio, vídeo e tela em tempo real não são
+      gravados pelo servidor do INCONCHAT.
+    </p>
+
+    <h2>3. Permissões do Dispositivo (Android e iOS)</h2>
+    <ul>
+      <li><strong>Câmera:</strong> captura de fotos, vídeos, stories e chamadas de vídeo.</li>
+      <li><strong>Microfone:</strong> gravação de mensagens de voz e chamadas de áudio/vídeo.</li>
+      <li><strong>Galeria / Mídia:</strong> seleção e salvamento de fotos, vídeos e documentos enviados ou recebidos.</li>
+      <li><strong>Localização (quando em uso):</strong> compartilhamento voluntário de localização dentro de uma conversa.</li>
+      <li><strong>Notificações:</strong> alertas de novas mensagens, chamadas recebidas e avisos de comunidades.</li>
+    </ul>
+
+    <h2>4. Controle de Privacidade e Direitos do Usuário</h2>
+    <p>Dentro do menu <strong>Configurações</strong> do aplicativo, o usuário pode a qualquer momento:</p>
+    <ul>
+      <li>Controlar quem visualiza foto de perfil, visto por último, status online e stories.</li>
+      <li>Ativar ou desativar confirmações de leitura e bloqueio de tela por PIN.</li>
+      <li>Bloquear ou desbloquear outros usuários por InconID.</li>
+      <li>Exportar uma cópia completa dos seus dados em formato JSON (<code>/api/account/export</code>).</li>
+      <li>Solicitar a exclusão definitiva da conta e remoção dos registros associados.</li>
+    </ul>
+
+    <h2>5. Segurança e Retenção</h2>
+    <p>
+      As sessões são autenticadas por tokens protegidos, cabeçalhos de segurança HTTP e validação de permissões
+      no backend em todas as rotas de conversas, comunidades e mídias. Não vendemos dados pessoais a terceiros
+      nem exibimos anúncios rastreadores de terceiros.
+    </p>
+
+    <footer>
+      INCONCHAT · Responsável / Proprietário: Rinzler · Identificador do aplicativo: <code>com.inconchat.app</code>
+    </footer>
+  </main>
+</body>
+</html>

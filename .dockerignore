@@ -1,0 +1,13 @@
+# Tudo que NAO deve entrar na imagem Docker (deixa o build rapido e leve)
+node_modules
+data
+uploads
+.git
+.github
+*.log
+.env
+.env.*
+!.env.example
+!.env.production.example
+coverage
+dist/*.map

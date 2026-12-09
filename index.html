@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="INCONCHAT" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
+    <title>INCONCHAT — Mensagens Privadas em Tempo Real</title>
+    <meta name="description" content="Plataforma independente de mensagens instantâneas em tempo real, stories, grupos, chamadas WebRTC e identidade INCONID." />
+    <meta name="keywords" content="mensagens, chat, conversas, stories, grupos, webrtc, inconid, inconchat" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="google" content="notranslate" />
+    <meta name="google-site-verification" content="" />
+
+    <link rel="canonical" href="https://inconchat.pages.dev/" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/pwa-192x192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+    <meta property="og:site_name" content="INCONCHAT" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content="INCONCHAT — Mensagens Privadas em Tempo Real" />
+    <meta property="og:description" content="Plataforma independente de mensagens instantâneas em tempo real, stories, grupos, chamadas WebRTC e identidade INCONID." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://inconchat.pages.dev/" />
+    <meta property="og:image" content="https://inconchat.pages.dev/pwa-512x512.png" />
+    <meta property="og:image:width" content="512" />
+    <meta property="og:image:height" content="512" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="INCONCHAT — Mensagens Privadas em Tempo Real" />
+    <meta name="twitter:description" content="Plataforma independente de mensagens instantâneas em tempo real, stories, grupos, chamadas WebRTC e identidade INCONID." />
+    <meta name="twitter:image" content="https://inconchat.pages.dev/pwa-512x512.png" />
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "INCONCHAT",
+      "url": "https://inconchat.pages.dev/",
+      "image": "https://inconchat.pages.dev/pwa-512x512.png",
+      "description": "Plataforma independente de mensagens instantâneas em tempo real, stories, grupos, chamadas WebRTC e identidade INCONID.",
+      "applicationCategory": "CommunicationApplication",
+      "operatingSystem": "All, Android, iOS, Web",
+      "browserRequirements": "Requires JavaScript. Requires HTML5.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" }
+    }
+    </script>
+
+    <!-- Aponta o front-end para o servidor da API. Edite public/api-origin.js. -->
+    <script src="/api-origin.js"></script>
+    <script>
+      (function () {
+        try {
+          var origin = (window.__INCONCHAT_API__ || '').trim().replace(/\/+$/, '');
+          if (origin && /^https:\/\/[a-z0-9.-]+(:\d+)?$/i.test(origin)) {
+            localStorage.setItem('inconchat_api_origin', origin);
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-white text-black dark:bg-black dark:text-white antialiased selection:bg-[#20C878]/25">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
