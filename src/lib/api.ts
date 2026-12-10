@@ -1,7 +1,7 @@
 import { Capacitor } from '@capacitor/core';
 import { getDetectedDeviceSnapshot } from './deviceDetect.ts';
 
-export const DEFAULT_CLOUD_RUN_ORIGIN = 'https://api.inconchat.duckdns.org';
+export const DEFAULT_CLOUD_RUN_ORIGIN = 'https://inconchat.onrender.com';
 const DEFAULT_NATIVE_API_ORIGIN = DEFAULT_CLOUD_RUN_ORIGIN;
 
 const API_ORIGIN_STORAGE_KEY = 'inconchat_api_origin';

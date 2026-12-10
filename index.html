@@ -56,6 +56,11 @@
       (function () {
         try {
           var origin = (window.__INCONCHAT_API__ || '').trim().replace(/\/+$/, '');
+          // O site estático (iconchat.pages.dev) sempre usa o servidor oficial no Render.
+          // Isso evita que um cache antigo do service worker aponte para o servidor antigo.
+          if (/\.pages\.dev$/i.test(location.hostname)) {
+            origin = 'https://inconchat.onrender.com';
+          }
           if (origin && /^https:\/\/[a-z0-9.-]+(:\d+)?$/i.test(origin)) {
             localStorage.setItem('inconchat_api_origin', origin);
           }

@@ -83,7 +83,12 @@ export function AuthScreen({ onAuthenticated }: AuthScreenProps) {
         } else if (code === 'auth/network-request-failed') {
           setError('Sem conexão de rede ao autenticar com o Google.');
         } else if (code === 'auth/unauthorized-domain') {
-          setError('Domínio ainda não autorizado para login Google neste ambiente.');
+          setError('Domínio ainda não autorizado para login Google neste ambiente. Use seu e-mail e senha — funciona normalmente.');
+        } else if (
+          code === 'auth/internal-error' ||
+          /requested action is invalid/i.test(String((err as Error)?.message || ''))
+        ) {
+          setError('O login com Google ainda não está liberado para este endereço. Use seu e-mail e senha — funciona normalmente.');
         } else {
           setError(err instanceof Error ? err.message : 'Não foi possível entrar com o Google.');
         }
