@@ -2,7 +2,7 @@ name: keep-alive-render
 
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 
 jobs:
@@ -11,5 +11,12 @@ jobs:
     steps:
       - name: Acordar o servidor INCONCHAT
         run: |
-          curl -fsS --max-time 90 https://inconchat.onrender.com/api/health
-          echo "Servidor ativo."
+          for i in 1 2 3; do
+            if curl -fsS --max-time 90 https://inconchat.onrender.com/api/health; then
+              echo "Servidor ativo."
+              exit 0
+            fi
+            sleep 15
+          done
+          echo "Falha ao acordar o servidor."
+          exit 1
